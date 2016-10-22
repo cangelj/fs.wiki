@@ -1,7 +1,8 @@
 1. 交行json数据结构：
 <br>
-    `````organizeName:机构名,`````
     `````organizeNo:机构号,`````
+    `````organizeName:机构名,`````
+    `````productNo:产品编号,`````
     `````productName:产品名,`````
     `````customerLevel:客户级别,`````
     `````startAmount:起始金额,`````
