@@ -1,20 +1,39 @@
-1. 交行json数据结构：
+json数据结构
 
-     * organizeType: 机构类别（01:银行,02:券商, 03:理财公司...)
-     * organizeNo:机构号(05:交通银行)
-     * organizeName:机构名
+     * organizeType: 机构类别（1:银行,2:券商, 3:理财公司...)
+     * organizeNo:机构号
+     * organizeName:机构名(交行bocom)
      * productNo:产品编号,
      * productName:产品名,
+     * prductType:产品类别(如股票，货币，混合),
+     * productStyle:产品类型(固定收益，浮动收益，保本等),
      * customerLevel:客户级别,
      * startAmount:起始金额,
+     * currency:币种,
      * riskLevel:风险等级,
      * earningRate:预期收益率,
      * productRegion:限售地区,
+     * startDate:发售起始日,
+     * endDate:发售截止日,
+     * expireDate:产品到期日,
+     * productTerm:产品期限,
      * productUrl:产品url
 
 
-2. 招行json数据：
+已获取数据
 
-http://www.cmbchina.com/cfweb/svrajax/product.ashx?op=search&type=m&pageindex=1&salestatus=&baoben=&currency=&term=&keyword=&series=01&risk=&city=&date=&pagesize=2000&orderby=ord1&t=0.5675271345005815
+1. 交通银行(抓取app.js，返回bocom.json)
 
+   organizeType:1
 
+   organizeNo:5
+
+   organizeName:bocom
+
+2. 招商银行(抓取cmb.js，返回cmb.json)
+
+   organizeType:1
+
+   organizeNo:6
+
+   organizeName:cmb
