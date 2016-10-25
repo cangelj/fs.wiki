@@ -10,6 +10,7 @@
     `````earningRate:预期收益率,`````
     `````productUrl:产品url`````
 
+
 2. 招行json数据
 <br>
 http://www.cmbchina.com/cfweb/svrajax/product.ashx?op=search&type=m&pageindex=1&salestatus=&baoben=&currency=&term=&keyword=&series=01&risk=&city=&date=&pagesize=2000&orderby=ord1&t=0.5675271345005815
