@@ -37,3 +37,6 @@ json数据结构
    organizeNo:6
 
    organizeName:cmb
+
+
+数据库版本：mysql-5.5.53
