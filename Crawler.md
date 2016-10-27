@@ -1,4 +1,4 @@
-json数据结构
+# json数据结构
 
      * organizeType: 机构类别（1:银行,2:券商, 3:理财公司...)
      * organizeNo:机构号
@@ -20,7 +20,7 @@ json数据结构
      * productUrl:产品url
 
 
-已获取数据
+## 已获取数据
 
 1. 交通银行(抓取app.js，返回bocom.json)
 
@@ -39,4 +39,7 @@ json数据结构
    organizeName:cmb
 
 
-数据库版本：mysql-5.5.53
+# 数据库
+
+
+版本：mysql-5.5.53
