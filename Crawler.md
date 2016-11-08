@@ -39,7 +39,24 @@
    organizeName:cmb
 
 
-# 数据库
+# 数据库 Mongodb
 
+##抓取数据写库：
 
-版本：mysql-5.5.53
+写入地址：localhost:27017
+
+写入数据库：crawler
+
+写入对象：datacollection
+
+代码：
+
+`var db = monk('localhost:27017/crawler');`
+
+`var collection = db.get('datacollection');`
+
+##数据库查询
+
+1./usr/local/mongodb/bin下执行./mongod --dbpath data/ --logpath logs/mongodb.log
+
+2.另开终端/usr/local/mongodb/bin下执行./mongo，然后use crawler，再操作datacollection，如db.datacollection.count()
