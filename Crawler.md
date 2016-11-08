@@ -57,6 +57,6 @@
 
 ##数据库查询
 
-1./usr/local/mongodb/bin下执行./mongod --dbpath data/ --logpath logs/mongodb.log
+1./usr/local/mongodb下执行./bin/mongod --dbpath data/ --logpath logs/mongodb.log
 
-2.另开终端/usr/local/mongodb/bin下执行./mongo，然后use crawler，再操作datacollection，如db.datacollection.count()
+2.另开终端/usr/local/mongodb下执行./bin/mongo，然后use crawler，再操作datacollection，如db.datacollection.find()
